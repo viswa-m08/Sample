@@ -1,0 +1,15 @@
+{
+	"urls": {
+		"storefront": "http://localhost:8000",
+		"adminOrders": "http://localhost:9000/app/orders"
+	},
+	"customer": {
+		"email": "test123@gmail.com",
+		"firstName": "John",
+		"lastName": "Doe",
+		"address": "123 Main St",
+		"postalCode": "12345",
+		"city": "Copenhagen",
+		"country": "Denmark"
+	}
+}

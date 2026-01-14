@@ -1,0 +1,35 @@
+{
+  "cookies": [
+    {
+      "name": "lng",
+      "value": "en",
+      "domain": "localhost",
+      "path": "/",
+      "expires": -1,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Strict"
+    },
+    {
+      "name": "connect.sid",
+      "value": "s%3At-N6XYYQ5KM9c20bAHCQQxbcH6jDLdC_.XcR%2FruFZZViTF48D94M5IBKC1r6MUkDTYXeFKNKGDSU",
+      "domain": "localhost",
+      "path": "/",
+      "expires": 1768370348.803912,
+      "httpOnly": true,
+      "secure": false,
+      "sameSite": "Lax"
+    }
+  ],
+  "origins": [
+    {
+      "origin": "http://localhost:9000",
+      "localStorage": [
+        {
+          "name": "lng",
+          "value": "en"
+        }
+      ]
+    }
+  ]
+}
